@@ -12,6 +12,40 @@ function Shot({ src, alt, narrow }) {
 // Newest first. Each post is an app update; `body` is its full text.
 const posts = [
   {
+    slug: 'chroma-2-15',
+    app: 'Chroma',
+    title: 'Chroma 2.15: Siri now knows your library',
+    date: '2026-12-16',
+    summary: 'Ask Siri about the movies and shows in your own library, then play them, download them, and switch subtitles, all by voice. Plus four free hours, theme songs, and New Arrivals since the last post.',
+    body: () => (
+      <>
+        <p>With iOS 27.3 and visionOS 27.3, the new Siri can work with apps, and Chroma 2.15 hands it your library. Siri can now find the movies and shows on your Plex, Jellyfin, or Emby server, tell you about them, and play them.</p>
+        <p><a href={CHROMA_APP_STORE}>Get Chroma on the App Store</a> for Apple Vision Pro, iPhone, iPad, and Apple TV.</p>
+
+        <h2>Ask about your library</h2>
+        <p>Siri can answer questions about what&rsquo;s in your library: who&rsquo;s in a movie, who directed it, its genre, year, and running time, and whether you&rsquo;ve watched it, are partway through it, or have downloaded it.</p>
+
+        <h2>Then act on it</h2>
+        <ul>
+          <li><strong>Play</strong> a title, or <strong>continue</strong> what you were watching.</li>
+          <li><strong>Open</strong> a title&rsquo;s page, or <strong>download</strong> it for later.</li>
+          <li><strong>Switch subtitles or the audio track</strong> while something is playing.</li>
+          <li>On Vision Pro, <strong>move what&rsquo;s playing</strong> into a cinema environment, back into a window, or onto the Nostalgia Machine or the Analog TV.</li>
+        </ul>
+        <p>This works on iPhone and iPad with Apple Intelligence on iOS 27.3 or later, and on Apple Vision Pro with visionOS 27.3 or later. It&rsquo;s the first version, so if Siri misses something it should handle, let me know.</p>
+
+        <h2>Since the last post</h2>
+        <ul>
+          <li><strong>Four hours of free watching.</strong> Chroma now includes four hours of free watching, no purchase needed, so you can try it on your own files before deciding anything. Chroma Pass still starts with a 7-day free trial.</li>
+          <li><strong>Theme songs.</strong> Hear a show&rsquo;s theme song on its page. Turn it on in Settings under Theme Songs.</li>
+          <li><strong>New Arrivals.</strong> The latest additions to your library sit together at the top of Home, with their trailers playing as you browse. You can turn it off from Edit Home.</li>
+        </ul>
+
+        <p>I&rsquo;d love to hear what you ask it on <a href={CHROMA_SUBREDDIT}>r/ChromaApp</a>.</p>
+      </>
+    ),
+  },
+  {
     slug: 'crossport-2-7',
     app: 'CrossPort',
     title: 'CrossPort 2.7: a voice of its own, and ready for iPhone Duo',
