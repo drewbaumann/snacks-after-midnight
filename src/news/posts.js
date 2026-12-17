@@ -12,6 +12,82 @@ function Shot({ src, alt, narrow }) {
 // Newest first. Each post is an app update; `body` is its full text.
 const posts = [
   {
+    slug: 'crossport-2-12',
+    app: 'CrossPort',
+    title: 'CrossPort 2.12: find any moment, and catch up on the story',
+    date: '2026-12-16',
+    summary: 'Search inside a book by describing what happened, recaps of the story so far, bookmarks that sync with your reader, PocketTTS voices, and a Bookshelf widget.',
+    body: () => (
+      <>
+        <p>CrossPort 2.12 is out now. It&rsquo;s been a busy couple of months since 2.7, so this post covers everything since: a way to find any moment in a book, recaps for when you come back to one, bookmarks, more voices, and a new widget.</p>
+        <p><a href={CROSSPORT_APP_STORE}>Get CrossPort on the App Store</a>. It&rsquo;s free.</p>
+
+        <h2>Find any moment</h2>
+        <ul>
+          <li><strong>Search inside a book.</strong> Find words as you type, or describe what happened in your own words and CrossPort finds the moment. It only looks back from where you are, so it never spoils what&rsquo;s ahead.</li>
+          <li><strong>Find Passage</strong> in Siri and Shortcuts: describe a moment, and the book opens to it.</li>
+          <li>Your books show up in <strong>Spotlight</strong> search.</li>
+        </ul>
+
+        <h2>Previously</h2>
+        <p>Come back to a book after a while and Apple Intelligence catches you up on the story so far, written only from the pages you&rsquo;ve read, so nothing is spoiled. Tap the recap button while reading for one anytime, and choose when they appear in Settings &rsaquo; Recap. Recaps need an iPhone with Apple Intelligence.</p>
+
+        <h2>Reading and listening</h2>
+        <ul>
+          <li><strong>Bookmarks.</strong> Tap the bookmark button to mark a page, and find them all beside Contents. They sync with your CrossPoint reader on firmware 1.4 or later.</li>
+          <li><strong>New reading controls.</strong> Drag the bar to move through the book with the chapter shown as you go, undo a jump, and show progress as a percentage or as pages.</li>
+          <li><strong>PocketTTS</strong>, a new Read Aloud voice with 17 voices, on more iPhones.</li>
+          <li><strong>Play from Here</strong> starts Read Aloud at any sentence you select, and <strong>Pronounce As</strong> fixes how it says a word, for one book or all of them.</li>
+        </ul>
+
+        <h2>Also new</h2>
+        <ul>
+          <li>A tall <strong>Bookshelf widget</strong> on iOS 27: the book you&rsquo;re reading, large, with your next four below it.</li>
+          <li>Reading position syncs reliably with current CrossPoint firmware, and books open where your reader left off.</li>
+          <li>Books you open from Files, AirDrop, or Share show up in your books with their covers.</li>
+          <li>On iPhone Duo, reader sheets use the whole cover screen.</li>
+        </ul>
+
+        <hr />
+        <p>CrossPort is on the <a href={CROSSPORT_APP_STORE}>App Store</a> for iPhone. See more on the <a href="/crossport/">CrossPort page</a>, and if you try it, <Link to="/contact">tell us what you think</Link>.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'chroma-2-15',
+    app: 'Chroma',
+    title: 'Chroma 2.15: Siri now knows your library',
+    date: '2026-12-16',
+    summary: 'Ask Siri about the movies and shows in your own library, then play them, download them, and switch subtitles, all by voice. Plus four free hours, theme songs, and New Arrivals since the last post.',
+    body: () => (
+      <>
+        <p>With iOS 27.3 and visionOS 27.3, the new Siri can work with apps, and Chroma 2.15 hands it your library. Siri can now find the movies and shows on your Plex, Jellyfin, or Emby server, tell you about them, and play them.</p>
+        <p><a href={CHROMA_APP_STORE}>Get Chroma on the App Store</a> for Apple Vision Pro, iPhone, iPad, and Apple TV.</p>
+
+        <h2>Ask about your library</h2>
+        <p>Siri can answer questions about what&rsquo;s in your library: who&rsquo;s in a movie, who directed it, its genre, year, and running time, and whether you&rsquo;ve watched it, are partway through it, or have downloaded it.</p>
+
+        <h2>Then act on it</h2>
+        <ul>
+          <li><strong>Play</strong> a title, or <strong>continue</strong> what you were watching.</li>
+          <li><strong>Open</strong> a title&rsquo;s page, or <strong>download</strong> it for later.</li>
+          <li><strong>Switch subtitles or the audio track</strong> while something is playing.</li>
+          <li>On Vision Pro, <strong>move what&rsquo;s playing</strong> into a cinema environment, back into a window, or onto the Nostalgia Machine or the Analog TV.</li>
+        </ul>
+        <p>This works on iPhone and iPad with Apple Intelligence on iOS 27.3 or later, and on Apple Vision Pro with visionOS 27.3 or later. It&rsquo;s the first version, so if Siri misses something it should handle, let me know.</p>
+
+        <h2>Since the last post</h2>
+        <ul>
+          <li><strong>Four hours of free watching.</strong> Chroma now includes four hours of free watching, no purchase needed, so you can try it on your own files before deciding anything. Chroma Pass still starts with a 7-day free trial.</li>
+          <li><strong>Theme songs.</strong> Hear a show&rsquo;s theme song on its page. Turn it on in Settings under Theme Songs.</li>
+          <li><strong>New Arrivals.</strong> The latest additions to your library sit together at the top of Home, with their trailers playing as you browse. You can turn it off from Edit Home.</li>
+        </ul>
+
+        <p>I&rsquo;d love to hear what you ask it on <a href={CHROMA_SUBREDDIT}>r/ChromaApp</a>.</p>
+      </>
+    ),
+  },
+  {
     slug: 'crossport-2-7',
     app: 'CrossPort',
     title: 'CrossPort 2.7: a voice of its own, and ready for iPhone Duo',

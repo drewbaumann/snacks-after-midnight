@@ -10,8 +10,11 @@ const img = (name) => `${base}/crossport/${name}`;
 const extras = [
   ['Files over WiFi', 'Browse the reader’s storage from your phone. Upload, rename, move, and delete, with progress for big files.'],
   ['Lighter EPUBs', 'Books are optimized on the way over, with images resized for the reader’s screen, and archive filenames cleaned up.'],
-  ['Home Screen widget', 'Your current book and how far along you are, one tap from opening it.'],
-  ['Siri and Shortcuts', 'Ask to continue reading, check your progress, or send a book to the reader.'],
+  ['Search inside a book', 'Find words as you type, or describe a moment in your own words. It only looks back from your place, so it never spoils what’s ahead.'],
+  ['Previously', 'Back after a break? Apple Intelligence recaps the story up to your place, using only the pages you’ve read.'],
+  ['Bookmarks', 'Mark a page and find it beside Contents. Bookmarks sync with your reader on CrossPoint 1.4 or later.'],
+  ['Widgets', 'Your current book and how far along you are, or a tall Bookshelf with your next four below it on iOS 27.'],
+  ['Siri, Shortcuts, and Spotlight', 'Continue reading, check your progress, send a book to the reader, or jump to a passage you describe. Your books show up in Spotlight too.'],
   ['A demo reader', 'No reader yet? Try CrossPort with a simulated one that comes with a book on it.'],
   ['In your language', 'English, French, German, Spanish, Portuguese, Japanese, Korean, and Chinese.'],
 ];
@@ -158,6 +161,7 @@ export default function CrossPort() {
         <ul className="points">
           <li>Your choice of font, size, and theme</li>
           <li>Opens instantly on the last page you read</li>
+          <li>Drag through the book with the chapter shown as you go, and undo a jump</li>
           <li>Send a book from your phone to the reader in one tap</li>
         </ul>
       </Feature>
@@ -170,7 +174,7 @@ export default function CrossPort() {
         art={<Phone src="read-aloud.webp" alt="CrossPort reading a page aloud, with playback controls under the text" />}
       >
         <p className="body">CrossPort reads to you, highlighting each word and turning the pages as it goes. It keeps going with the screen locked, with controls on the Lock Screen.</p>
-        <p className="body">On recent iPhones there’s also a neural voice for English books that runs entirely on the phone. Read a passage aloud, and it can read to you in your own voice.</p>
+        <p className="body">Natural neural voices run entirely on the phone, including 17 PocketTTS voices, or read a passage aloud and it reads to you in your own voice. Select any sentence to start there, and teach it how to say a name with Pronounce As.</p>
       </Feature>
 
       <Feature
